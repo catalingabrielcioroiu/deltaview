@@ -1,0 +1,55 @@
+--- probe_teren cell0 ---
+# DeltaView – probele de teren (referința de laborator)
+
+**Pe scurt.** Aici se construiește tabelul cu toate probele de laborator folosite ca referință: GEM 2021, GEM 2022, ASTRA 2025 și EMODnet. Toate notebook-urile de validare și calibrare citesc acest tabel. Tot aici intră datele noi (INCDM „Grigore Antipa”, campanii noi).
+
+**De ce există (4.12.2026).** Laboratorul a confirmat că pentru campania GEM 2021 coloana corectă este `Chla` (ecuațiile Lorenzen, corectată cu acid). Tabelul vechi folosea pentru 2021 coloana tricromatică `chla`, cu valori de ~2,8 ori mai mari. Notebook-ul pune valorile corecte și marchează probele îndoielnice, cu aceleași reguli ca în notebook-ul Mihaelei.
+
+| | |
+|---|---|
+| **Intrări** | `date/insitu_suprafata_GEM_2021_2022.csv` (probele GEM, cu ambele coloane din 2021); tabelul original, păstrat în `date/jurnale/` |
+| **Ieșire** | `date/corectie_coasta_tabel_antrenare.csv`: probele, valoarea din satelit, salinitatea din model, distanțele |
+| **Cine îl folosește** | Etapele 6 și 7, testul compozitelor, calibrarea hărții zilnice, hărțile de teren, Sentinel-2 |
+
+**Pașii:** P0 → P1 → P2 (doar dacă ai date noi) → P3 → P4. Celulele se pot rula de câte ori vrei: pornesc mereu de la tabelul original.
+
+Rulează cu Shift+Enter.
+--- probe_teren cell5 ---
+**Celula P2: probe noi (opțional).** Pui în `date/probe_noi/` câte un fișier CSV pe sursă (de exemplu `INCDM_2016_2025.csv`), cu coloanele:
+
+| coloană | ce conține |
+|---|---|
+| `sursa` | numele sursei, de ex. „INCDM 2023” |
+| `statie` | numele stației |
+| `data_ora` | data și ora prelevării, de ex. `2023-07-14 09:30` (UTC, dacă se știe) |
+| `lat`, `lon` | poziția, în grade zecimale |
+| `chl_lab` | clorofila-a de laborator la suprafață (0–2 m), în mg/m³ (= µg/L) |
+| `metoda_lab` | metoda de laborator: HPLC, Lorenzen, tricromatic, fluorimetric (opțional, dar important) |
+
+Celula ia singură valoarea din satelit: produsul Copernicus din arhiva DeltaView, aceeași zi sau ±1 zi, 3×3 pixeli, minimum 5 valizi. Probele GEM și ASTRA din notebook-ul Mihaelei sunt aceleași ca aici, deci nu se adaugă a doua oară. Dacă folderul e gol, celula nu face nimic.
+--- probe_teren cell7 ---
+**Celula P3: steagurile de calitate.** Aceleași reguli ca la Mihaela:
+* **valoare repetată:** aceeași valoare exactă (6 zecimale) la mai multe stații din aceeași campanie e, foarte probabil, o valoare de umplutură. Proba rămâne în tabel, dar e marcată, iar statisticile se dau și fără ea. La EMODnet nu se aplică, pentru că acolo valorile sunt rotunjite;
+* **sub limita de detecție:** sub 0,02 mg/m³ (proba MA03 din 2021, 0,002, nu e deja în tabel).
+--- CITESTE L237 ---
+| `balize_chl_corectat.csv` | `date/` | 921 de zile cu `chl_baliza_corectat` (fluorescență + turbiditate + salinitate) | Q3 | final. **Ancorat pe satelit:** bun pentru ML (Mihaela), **nu** pentru a valida satelitul |
+
+=== VERIFICARE NOTEBOOK-URI ===
+00_probe_teren/DeltaView_probe_teren.ipynb | ok | celule 11 (cod 5) | erori in celulele [] | ordine ok | nerulate 0 | goale 0 | kernel python3 | [] | start: # DeltaView – probele de teren (referința de laborator)  **P
+00_utilitare/DeltaView_ordine_fisiere.ipynb | ok | celule 16 (cod 7) | erori in celulele [] | ordine ok | nerulate 7 | goale 0 | kernel python3 | ['Untitled'] | start: # DeltaView – ordinea fișierelor  Notebookul ăsta mută rezul
+01_procesare_satelit/DeltaView_v1_test_sateliti.ipynb | ok | celule 14 (cod 12) | erori in celulele [] | ordine ok | nerulate 0 | goale 0 | kernel python3 | [] | start: # DeltaView – v1: primul test al sateliților (arhivă)
+01_procesare_satelit/DeltaView_v2.ipynb | ok | celule 35 (cod 17) | erori in celulele [22, 30] | ordine neordonat | nerulate 2 | goale 0 | kernel python3 | ['/content/', 'drive/MyDrive'] | start: # DeltaView – calitatea apei costiere din satelit (Sulina – 
+02_validare_GEM/DeltaView_validare.ipynb | ok | celule 20 (cod 9) | erori in celulele [] | ordine ok | nerulate 9 | goale 0 | kernel python3 | [] | start: # DeltaView – validarea sateliților cu măsurătorile GEM (202
+03_ASTRA_Copernicus/DeltaView_SeaDataNet_CMEMS.ipynb | ok | celule 14 (cod 6) | erori in celulele [] | ordine ok | nerulate 6 | goale 0 | kernel python3 | [] | start: # DeltaView — validare cu SeaDataNet (ASTRA 2025) și produsu
+04_balize_EUXINUS/DeltaView_balize.ipynb | ok | celule 23 (cod 10) | erori in celulele [] | ordine ok | nerulate 0 | goale 0 | kernel python3 | [] | start: # DeltaView — balizele EUXINUS față de satelit (Copernicus O
+05_06_EMODnet_corectie_coasta/DeltaView_corectie_coasta.ipynb | ok | celule 8 (cod 3) | erori in celulele [] | ordine ok | nerulate 0 | goale 0 | kernel python3 | [] | start: # DeltaView — corecția pentru coastă a clorofilei Copernicus
+07_POLYMER_raport_regional/DeltaView_test_raport_benzi.ipynb | ok | celule 10 (cod 4) | erori in celulele [] | ordine ok | nerulate 0 | goale 0 | kernel python3 | [] | start: # DeltaView — test: corecția atmosferică POLYMER + algoritmu
+08_arhiva_turbiditate/DeltaView_arhiva.ipynb | ok | celule 12 (cod 5) | erori in celulele [] | ordine ok | nerulate 0 | goale 0 | kernel python3 | [] | start: # DeltaView – săptămâna 1: arhiva de clorofilă și transparen
+08_arhiva_turbiditate/DeltaView_test_compozit.ipynb | ok | celule 8 (cod 3) | erori in celulele [] | ordine ok | nerulate 0 | goale 0 | kernel python3 | [] | start: # DeltaView – test: cât crește precizia cu compozite și filt
+08_arhiva_turbiditate/DeltaView_turbiditate.ipynb | ok | celule 11 (cod 4) | erori in celulele [] | ordine ok | nerulate 0 | goale 0 | kernel python3 | [] | start: # DeltaView – turbiditatea și materia în suspensie: verifica
+09_harti_ROSPIN/DeltaView_calibrare_teren.ipynb | ok | celule 8 (cod 3) | erori in celulele [] | ordine ok | nerulate 0 | goale 0 | kernel python3 | [] | start: # DeltaView – harta calibrată pe datele de teren  Valorile d
+09_harti_ROSPIN/DeltaView_harta_teren.ipynb | ok | celule 8 (cod 3) | erori in celulele [] | ordine ok | nerulate 0 | goale 0 | kernel python3 | [] | start: # DeltaView – satelit și teren în aceeași zi, pe hartă  Pent
+09_harti_ROSPIN/DeltaView_harti_proba.ipynb | ok | celule 12 (cod 5) | erori in celulele [] | ordine ok | nerulate 0 | goale 0 | kernel python3 | [] | start: # DeltaView – hărți de probă  Câteva variante de hartă din a
+09_harti_ROSPIN/DeltaView_saptamana2.ipynb | ok | celule 13 (cod 5) | erori in celulele [] | ordine neordonat | nerulate 0 | goale 0 | kernel python3 | [] | start: # DeltaView – săptămâna 2: actualizarea zilnică și harta ROS
+10_sentinel2/DeltaView_sentinel2.ipynb | ok | celule 12 (cod 5) | erori in celulele [] | ordine ok | nerulate 2 | goale 0 | kernel python3 | [] | start: # DeltaView – Sentinel-2 la 100 m (produsul Copernicus HR), 
+11_interfata_web/DeltaView_export_web.ipynb | ok | celule 3 (cod 1) | erori in celulele [] | ordine ok | nerulate 0 | goale 0 | kernel python3 | [] | start: # DeltaView – exportul hărților pentru pagina web  **Pe scur

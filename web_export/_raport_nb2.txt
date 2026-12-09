@@ -1,0 +1,35 @@
+--- v2 cell22 (exec 12) src start: 'CUB = DATE / "cub_deltaview.zarr"\nVARS_CUB = ["chl_nn", "chl_oc4me", "tsm_nn", "kd490", "sst"]\nUNITATI = {"chl_nn": "mg m-3", "chl_oc4me": "mg m-3", "tsm_nn": "g m-3", "kd490": "m-1", "sst": "degC"}\n\n'
+EROARE: KeyboardInterrupt: 
+markdown inainte: '## Partea A – traseul operațional: cubul zilnic\n\n**Celula 9: construirea cubului Zarr.** Pentru fiecare zi din `PERIOADA` scrie pe Drive o „felie” cu `chl_nn`, `chl_oc4me`, `tsm_nn`, `kd490` și `sst`.'
+--- v2 cell30 (exec 20) src start: 'PASI = {"olci_l2_esa": zi_olci_esa, "nasa_l2": zi_nasa, "polymer": zi_polymer, "acolite_s2": zi_acolite}\nrezultate = dict(zi_sst(ZI_TEST))\nfor nume, functie in PASI.items():\n    if not ALGORITMI.get(n'
+EROARE: PermissionError: [Errno 13] Permission denied: '/home/work/Desktop/coasta_ro_2024/deltaview/date/comparatie_2025-07-11.nc'
+markdown inainte: '**Celula 13: rularea tuturor algoritmilor pe ziua de test.** Rulează, pentru `ZI_TEST`, fiecare algoritm bifat în Celula 1 și salvează rezultatele pe grila comună în `date/comparatie_<zi>.nc`. Dacă un'
+v2 cell5 colab: drive.mount("/content/drive") / LUCRU = Path("/content/drive/MyDrive/coasta_ro_2024/deltaview") / TMP = Path("/content/tmp")
+00_probe_teren/DeltaView_probe_teren.ipynb: sedila 0, virgula 48, card 'Pe scurt': True
+00_utilitare/DeltaView_ordine_fisiere.ipynb: sedila 0, virgula 75, card 'Pe scurt': True
+01_procesare_satelit/DeltaView_v1_test_sateliti.ipynb: sedila 0, virgula 15, card 'Pe scurt': True
+01_procesare_satelit/DeltaView_v2.ipynb: sedila 0, virgula 140, card 'Pe scurt': True
+02_validare_GEM/DeltaView_validare.ipynb: sedila 0, virgula 83, card 'Pe scurt': True
+03_ASTRA_Copernicus/DeltaView_SeaDataNet_CMEMS.ipynb: sedila 0, virgula 42, card 'Pe scurt': True
+04_balize_EUXINUS/DeltaView_balize.ipynb: sedila 0, virgula 51, card 'Pe scurt': True
+05_06_EMODnet_corectie_coasta/DeltaView_corectie_coasta.ipynb: sedila 0, virgula 29, card 'Pe scurt': True
+07_POLYMER_raport_regional/DeltaView_test_raport_benzi.ipynb: sedila 0, virgula 38, card 'Pe scurt': True
+08_arhiva_turbiditate/DeltaView_arhiva.ipynb: sedila 0, virgula 52, card 'Pe scurt': True
+08_arhiva_turbiditate/DeltaView_test_compozit.ipynb: sedila 0, virgula 35, card 'Pe scurt': True
+08_arhiva_turbiditate/DeltaView_turbiditate.ipynb: sedila 0, virgula 54, card 'Pe scurt': True
+09_harti_ROSPIN/DeltaView_calibrare_teren.ipynb: sedila 0, virgula 44, card 'Pe scurt': True
+09_harti_ROSPIN/DeltaView_harta_teren.ipynb: sedila 0, virgula 42, card 'Pe scurt': True
+09_harti_ROSPIN/DeltaView_harti_proba.ipynb: sedila 0, virgula 50, card 'Pe scurt': True
+09_harti_ROSPIN/DeltaView_saptamana2.ipynb: sedila 0, virgula 43, card 'Pe scurt': True
+10_sentinel2/DeltaView_sentinel2.ipynb: sedila 0, virgula 113, card 'Pe scurt': True
+11_interfata_web/DeltaView_export_web.ipynb: sedila 0, virgula 45, card 'Pe scurt': True
+CITESTE-MA.md: sedila 0, virgula 326, card 'Pe scurt': True
+unelte/polymer/README.md: sedila 0, virgula 0, card 'Pe scurt': False
+unelte/polymer/README_v5.md: sedila 0, virgula 0, card 'Pe scurt': False
+ordine_fisiere md0: # DeltaView – ordinea fișierelor
+
+Notebookul ăsta mută rezultatele din `date/` în subfoldere pe teme și actualizează căile în celelalte notebook-uri și în scripturile din `unelte/`. Apoi face un inventar automat al fiecărui fișier. Explicația fiecărei ieșiri e în `CITESTE-MA.md`.
+
+**Înainte să începi:**
+1. Nu trebuie să ruleze nimic în fundal (POLYMER, ACOLITE, `tmux`). Celula 1 verifică.
+2. **Închide în JupyterLab celelalte notebook-uri DeltaView** (File → Close Tab, fără să le salvezi). Celula

@@ -1,0 +1,53 @@
+[dir] balize_CB/ (2): balize_CB_2024_zilnic_qc_compact.csv, potriviri_satelit_CB_2024.csv
+balize_chl_corectat.csv  0.14 MB
+balize_coasta.csv  0.00 MB
+balize_corectie_coeficienti.json  0.00 MB
+balize_corectie_cv.csv  0.00 MB
+balize_corectie_serii.png  0.22 MB
+balize_fluo_qc_segmente.csv  0.30 MB
+balize_orar.csv  11.61 MB
+balize_scatter_fluo_vs_CMEMS.png  0.13 MB
+balize_serii_fluo_vs_CMEMS.png  0.21 MB
+balize_zilnic_07-12UTC.csv  0.55 MB
+calibrare_coeficienti.json  0.00 MB
+calibrare_harta_exemplu.png  0.76 MB
+calibrare_validare_incrucisata.csv  0.00 MB
+cmems_chl_la_balize.csv  0.41 MB
+comparatie_2025-07-10.csv  0.00 MB
+comparatie_2025-07-10.nc  21.77 MB
+comparatie_2025-07-11.csv  0.00 MB
+comparatie_2025-07-11.nc  21.77 MB
+corectie_coasta_cv.csv  0.00 MB
+corectie_coasta_eroare.png  0.09 MB
+corectie_coasta_tabel_antrenare.csv  0.02 MB
+[zarr] cub_deltaview.zarr
+[dir] emodnet/ (6): EMD_Eutrophication_BlackSea_2025_unrestricted, EMD_Eutrophication_BlackSea_2025_unrestricted.zip, log_descarcare.txt, log_filtrare.txt, log_filtrare2.txt, log_matchup.txt
+[dir] harti_proba/ (4): H1_ultima_zi_senina_20261011.png, H2_ultima_valoare_3zile_20261105.png, H3_mediana_vara.png, H4_D5_P90_2025.png
+[dir] harti_teren/ (28): s2hr_chl_20220731.png, s2hr_olci_teren_1la1.png, teren_chl_20210813.png, teren_chl_20210814.png, teren_chl_20210815.png, teren_chl_20210816.png, teren_chl_20210817.png, teren_chl_20210818.png, teren_chl_20210819.png, teren_chl_20210912.png, teren_chl_20210913.png, teren_chl_20210914.png, teren_chl_20220729.png, teren_chl_20220730.png, teren_chl_20220731.png, teren_chl_20220801.png, teren_chl_20220802.png, teren_chl_20220803.png, teren_chl_20250917.png, teren_chl_20250919.png, teren_chl_20250920.png, teren_toate_zilele_1la1.png, teren_tur_20210912.png, teren_tur_20210913.png, teren_tur_20210914.png
+[dir] insitu_cmems/ (6): BO, CT, GL, MO, PF, index_selectie.csv
+insitu_suprafata_EMODnet.csv  0.02 MB
+insitu_suprafata_GEM_2021_2022.csv  0.01 MB
+insitu_suprafata_SeaDataNet.csv  0.00 MB
+[dir] jurnale/ (7): CITESTE-MA_20261203_inainte.md, actualizare.lock, arhiva_completare.json, corectie_coasta_tabel_antrenare_2021_tricromatic.csv, inainte_20261204, log_arhiva.txt, mutari_notebookuri_20261203.csv
+log_balize.txt  0.00 MB
+log_sal.txt  0.00 MB
+log_tr.txt  0.00 MB
+matchup_ASTRA_2025-09.csv  0.00 MB
+matchup_GEM_2021_2022.csv  0.02 MB
+matchup_GEM_2021_2022.png  0.22 MB
+matchup_balize_CMEMS.csv  0.16 MB
+ne_10m_land.zip  3.27 MB
+[dir] probe_noi/ (0): 
+[dir] rospin/ (28): harta_20261112.png, harta_20261112_necalibrat.png, harta_20261113.png, harta_20261114.png, harta_20261115.png, harta_20261116.png, harta_20261117.png, harta_20261118.png, harta_20261119.png, harta_20261120.png, harta_20261121.png, harta_20261122.png, harta_20261123.png, harta_20261124.png, harta_20261125.png, harta_20261126.png, harta_20261127.png, harta_20261130.png, harta_20261201.png, harta_20261202.png, harta_20261203.png, harta_20261203_necalibrat.png, harta_20261204.png, harta_20261205.png, harta_20261206.png
+[dir] satelit/ (1): arhiva_cmems_olci300.zarr
+[dir] seadatanet/ (1): order_78767
+test_raport_benzi.png  0.11 MB
+test_raport_benzi_matchup.csv  0.02 MB
+test_raport_benzi_rezultate.csv  0.00 MB
+[dir] tmp/ (0): 
+[dir] validare/ (10): calibrare_s2hr.json, calibrare_teren.json, calibrare_teren_cv.csv, s2hr_teren.csv, s2hr_teren_statistici.csv, teren_aceeasi_zi.csv, test_compozit_chl.csv, test_compozit_tur.csv, validare_turbiditate_balize.csv, validare_turbiditate_probe.csv
+validare_CMEMS_GEM_ASTRA.png  0.19 MB
+validare_CMEMS_toate_referintele.csv  0.00 MB
+validare_balize_pe_ani.csv  0.00 MB
+validare_pe_campanii.csv  0.00 MB
+[dir] zilnic/ (29): log.txt, log_astra.txt, log_corectie.txt, log_raport_benzi.txt, sat_2021-08-12.nc, sat_2021-08-13.nc, sat_2021-08-14.nc, sat_2021-08-15.nc, sat_2021-08-16.nc, sat_2021-08-17.nc, sat_2021-08-18.nc, sat_2021-08-19.nc, sat_2021-08-20.nc, sat_2022-07-28.nc, sat_2022-07-29.nc, sat_2022-07-30.nc, sat_2022-07-31.nc, sat_2022-08-01.nc, sat_2022-08-02.nc, sat_2022-08-03.nc, sat_2022-08-04.nc, sat_2025-09-16.nc, sat_2025-09-17.nc, sat_2025-09-18.nc, sat_2025-09-19.nc

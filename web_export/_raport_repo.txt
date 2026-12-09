@@ -1,0 +1,235 @@
+FISIERE (fara date/, tmp/, _de_sters/, web_export/, acolite):
+    0.02 MB  00_probe_teren/DeltaView_probe_teren.ipynb
+    0.02 MB  00_utilitare/DeltaView_ordine_fisiere.ipynb
+    1.42 MB  01_procesare_satelit/DeltaView_v1_test_sateliti.ipynb
+    0.89 MB  01_procesare_satelit/DeltaView_v2.ipynb
+    0.02 MB  02_validare_GEM/DeltaView_validare.ipynb
+    0.02 MB  03_ASTRA_Copernicus/DeltaView_SeaDataNet_CMEMS.ipynb
+    0.69 MB  04_balize_EUXINUS/DeltaView_balize.ipynb
+    0.13 MB  05_06_EMODnet_corectie_coasta/DeltaView_corectie_coasta.ipynb
+    0.16 MB  07_POLYMER_raport_regional/DeltaView_test_raport_benzi.ipynb
+    1.17 MB  08_arhiva_turbiditate/DeltaView_arhiva.ipynb
+    0.06 MB  08_arhiva_turbiditate/DeltaView_test_compozit.ipynb
+    1.40 MB  08_arhiva_turbiditate/DeltaView_turbiditate.ipynb
+    0.92 MB  09_harti_ROSPIN/DeltaView_calibrare_teren.ipynb
+    0.96 MB  09_harti_ROSPIN/DeltaView_harta_teren.ipynb
+    2.59 MB  09_harti_ROSPIN/DeltaView_harti_proba.ipynb
+    1.67 MB  09_harti_ROSPIN/DeltaView_saptamana2.ipynb
+    0.04 MB  10_sentinel2/DeltaView_sentinel2.ipynb
+    0.01 MB  11_interfata_web/DeltaView_export_web.ipynb
+    0.04 MB  CITESTE-MA.md
+    0.01 MB  config/mare.geojson
+    0.00 MB  config/ne_10m_ocean.dbf
+    0.00 MB  config/ne_10m_ocean.prj
+    7.18 MB  config/ne_10m_ocean.shp
+    0.00 MB  config/ne_10m_ocean.shx
+    0.01 MB  unelte/actualizare_zilnica.py
+    0.01 MB  unelte/arhiva_cmems.py
+    0.00 MB  unelte/corectie_campanii.py
+    0.01 MB  unelte/harta_rospin.py
+    0.00 MB  unelte/polymer/.env
+    0.00 MB  unelte/polymer/.gitattributes
+    0.00 MB  unelte/polymer/.gitignore
+    0.03 MB  unelte/polymer/CHANGELOG.TXT
+    0.01 MB  unelte/polymer/LICENCE.TXT
+    0.01 MB  unelte/polymer/README.md
+    0.00 MB  unelte/polymer/README_v5.md
+    0.00 MB  unelte/polymer/build/cp311/.gitignore
+    0.00 MB  unelte/polymer/build/cp311/.hgignore
+    0.03 MB  unelte/polymer/build/cp311/.ninja_deps
+    0.00 MB  unelte/polymer/build/cp311/.ninja_log
+    0.01 MB  unelte/polymer/build/cp311/build.ninja
+    0.34 MB  unelte/polymer/build/cp311/clut.cpython-311-x86_64-linux-gnu.so
+    1.52 MB  unelte/polymer/build/cp311/clut.cpython-311-x86_64-linux-gnu.so.p/clut.pyx.c
+    0.00 MB  unelte/polymer/build/cp311/clut.cpython-311-x86_64-linux-gnu.so.p/clut.pyx.c.dep
+    0.46 MB  unelte/polymer/build/cp311/clut.cpython-311-x86_64-linux-gnu.so.p/meson-generated_clut.pyx.c.o
+    0.01 MB  unelte/polymer/build/cp311/compile_commands.json
+    0.00 MB  unelte/polymer/build/cp311/libfresnel.a
+    0.01 MB  unelte/polymer/build/cp311/libfresnel.a.p/polymer_fresnel.c.o
+    0.00 MB  unelte/polymer/build/cp311/meson-info/intro-benchmarks.json
+    0.01 MB  unelte/polymer/build/cp311/meson-info/intro-buildoptions.json
+    0.00 MB  unelte/polymer/build/cp311/meson-info/intro-buildsystem_files.json
+    0.00 MB  unelte/polymer/build/cp311/meson-info/intro-compilers.json
+    0.00 MB  unelte/polymer/build/cp311/meson-info/intro-dependencies.json
+    0.00 MB  unelte/polymer/build/cp311/meson-info/intro-install_plan.json
+    0.00 MB  unelte/polymer/build/cp311/meson-info/intro-installed.json
+    0.00 MB  unelte/polymer/build/cp311/meson-info/intro-machines.json
+    0.00 MB  unelte/polymer/build/cp311/meson-info/intro-projectinfo.json
+    0.02 MB  unelte/polymer/build/cp311/meson-info/intro-targets.json
+    0.00 MB  unelte/polymer/build/cp311/meson-info/intro-tests.json
+    0.00 MB  unelte/polymer/build/cp311/meson-info/meson-info.json
+    0.01 MB  unelte/polymer/build/cp311/meson-logs/meson-log.txt
+    0.00 MB  unelte/polymer/build/cp311/meson-logs/meson-python-build-log.txt
+    0.00 MB  unelte/polymer/build/cp311/meson-logs/meson-setup.txt
+    0.08 MB  unelte/polymer/build/cp311/meson-private/build.dat
+    0.00 MB  unelte/polymer/build/cp311/meson-private/cleantrees.dat
+    0.00 MB  unelte/polymer/build/cp311/meson-private/cmd_line.txt
+    0.09 MB  unelte/polymer/build/cp311/meson-private/coredata.dat
+    0.00 MB  unelte/polymer/build/cp311/meson-private/install.dat
+    0.00 MB  unelte/polymer/build/cp311/meson-private/meson.lock
+    0.00 MB  unelte/polymer/build/cp311/meson-private/meson_benchmark_setup.dat
+    0.00 MB  unelte/polymer/build/cp311/meson-private/meson_test_setup.dat
+    0.00 MB  unelte/polymer/build/cp311/meson-private/pycompile.py
+    0.00 MB  unelte/polymer/build/cp311/meson-private/python-3.11-installed.json
+    0.00 MB  unelte/polymer/build/cp311/meson-private/sanity_check_for_c.c
+    0.02 MB  unelte/polymer/build/cp311/meson-private/sanity_check_for_c.exe
+    0.29 MB  unelte/polymer/build/cp311/meson-private/sanity_check_for_cython.c
+    0.00 MB  unelte/polymer/build/cp311/meson-private/sanity_check_for_cython.pyx
+    0.08 MB  unelte/polymer/build/cp311/meson-private/sanity_check_for_cython.so
+    0.00 MB  unelte/polymer/build/cp311/meson-python-native-file.ini
+    0.37 MB  unelte/polymer/build/cp311/neldermead.cpython-311-x86_64-linux-gnu.so
+    0.49 MB  unelte/polymer/build/cp311/neldermead.cpython-311-x86_64-linux-gnu.so.p/meson-generated_neldermead.pyx.c.o
+    1.60 MB  unelte/polymer/build/cp311/neldermead.cpython-311-x86_64-linux-gnu.so.p/neldermead.pyx.c
+    0.00 MB  unelte/polymer/build/cp311/neldermead.cpython-311-x86_64-linux-gnu.so.p/neldermead.pyx.c.dep
+    0.52 MB  unelte/polymer/build/cp311/polymer_main.cpython-311-x86_64-linux-gnu.so
+    0.67 MB  unelte/polymer/build/cp311/polymer_main.cpython-311-x86_64-linux-gnu.so.p/meson-generated_polymer_main.pyx.c.o
+    1.89 MB  unelte/polymer/build/cp311/polymer_main.cpython-311-x86_64-linux-gnu.so.p/polymer_main.pyx.c
+    0.00 MB  unelte/polymer/build/cp311/polymer_main.cpython-311-x86_64-linux-gnu.so.p/polymer_main.pyx.c.dep
+    0.31 MB  unelte/polymer/build/cp311/polymer_minimizer.cpython-311-x86_64-linux-gnu.so
+    0.41 MB  unelte/polymer/build/cp311/polymer_minimizer.cpython-311-x86_64-linux-gnu.so.p/meson-generated_polymer_minimizer.pyx.c.o
+    1.41 MB  unelte/polymer/build/cp311/polymer_minimizer.cpython-311-x86_64-linux-gnu.so.p/polymer_minimizer.pyx.c
+    0.00 MB  unelte/polymer/build/cp311/polymer_minimizer.cpython-311-x86_64-linux-gnu.so.p/polymer_minimizer.pyx.c.dep
+    0.56 MB  unelte/polymer/build/cp311/water.cpython-311-x86_64-linux-gnu.so
+    0.78 MB  unelte/polymer/build/cp311/water.cpython-311-x86_64-linux-gnu.so.p/meson-generated_water.pyx.c.o
+    2.26 MB  unelte/polymer/build/cp311/water.cpython-311-x86_64-linux-gnu.so.p/water.pyx.c
+    0.00 MB  unelte/polymer/build/cp311/water.cpython-311-x86_64-linux-gnu.so.p/water.pyx.c.dep
+    0.01 MB  unelte/polymer/environment.yml
+    0.00 MB  unelte/polymer/example.py
+    0.00 MB  unelte/polymer/makefile
+    0.00 MB  unelte/polymer/meson.build
+    0.15 MB  unelte/polymer/pixi.lock
+    0.00 MB  unelte/polymer/polymer/__init__.py
+    0.02 MB  unelte/polymer/polymer/ancillary.py
+    0.01 MB  unelte/polymer/polymer/ancillary_era.py
+    0.01 MB  unelte/polymer/polymer/ancillary_era5.py
+    0.01 MB  unelte/polymer/polymer/atm.py
+    0.00 MB  unelte/polymer/polymer/block.py
+    0.00 MB  unelte/polymer/polymer/bodhaine.py
+    0.00 MB  unelte/polymer/polymer/cli.py
+    0.34 MB  unelte/polymer/polymer/clut.cpython-311-x86_64-linux-gnu.so
+    0.00 MB  unelte/polymer/polymer/clut.pxd
+    0.01 MB  unelte/polymer/polymer/clut.pyx
+    0.00 MB  unelte/polymer/polymer/common.py
+    0.01 MB  unelte/polymer/polymer/copernicus_dem.py
+    0.01 MB  unelte/polymer/polymer/fresnel.c
+    0.00 MB  unelte/polymer/polymer/get_auxdata.py
+    0.00 MB  unelte/polymer/polymer/glint.py
+    0.00 MB  unelte/polymer/polymer/globe.py
+    0.01 MB  unelte/polymer/polymer/gsw.py
+    0.01 MB  unelte/polymer/polymer/hico.py
+    0.01 MB  unelte/polymer/polymer/level1.py
+    0.02 MB  unelte/polymer/polymer/level1_ascii.py
+    0.01 MB  unelte/polymer/polymer/level1_hico.py
+    0.01 MB  unelte/polymer/polymer/level1_landsat8.py
+    0.00 MB  unelte/polymer/polymer/level1_landsat8_meta.py
+    0.01 MB  unelte/polymer/polymer/level1_meris.py
+    0.02 MB  unelte/polymer/polymer/level1_msi.py
+    0.01 MB  unelte/polymer/polymer/level1_nasa.py
+    0.02 MB  unelte/polymer/polymer/level1_netcdf.py
+    0.00 MB  unelte/polymer/polymer/level1_olci.py
+    0.01 MB  unelte/polymer/polymer/level1_prisma.py
+    0.01 MB  unelte/polymer/polymer/level1_safe.py
+    0.01 MB  unelte/polymer/polymer/level2.py
+    0.01 MB  unelte/polymer/polymer/level2_hdf.py
+    0.00 MB  unelte/polymer/polymer/level2_nc.py
+    0.09 MB  unelte/polymer/polymer/luts.py
+    0.02 MB  unelte/polymer/polymer/main.py
+    0.02 MB  unelte/polymer/polymer/main_v5.py
+    0.37 MB  unelte/polymer/polymer/neldermead.cpython-311-x86_64-linux-gnu.so
+    0.00 MB  unelte/polymer/polymer/neldermead.pxd
+    0.01 MB  unelte/polymer/polymer/neldermead.pyx
+    0.04 MB  unelte/polymer/polymer/params.py
+    0.52 MB  unelte/polymer/polymer/polymer_main.cpython-311-x86_64-linux-gnu.so
+    0.03 MB  unelte/polymer/polymer/polymer_main.pyx
+    0.31 MB  unelte/polymer/polymer/polymer_minimizer.cpython-311-x86_64-linux-gnu.so
+    0.00 MB  unelte/polymer/polymer/polymer_minimizer.pxd
+    0.01 MB  unelte/polymer/polymer/polymer_minimizer.pyx
+    0.01 MB  unelte/polymer/polymer/polymer_solver.py
+    0.01 MB  unelte/polymer/polymer/postprocess_modis.py
+    0.01 MB  unelte/polymer/polymer/postprocess_viirs.py
+    0.01 MB  unelte/polymer/polymer/prisma.py
+    0.01 MB  unelte/polymer/polymer/srtm.py
+    0.00 MB  unelte/polymer/polymer/tests.py
+    0.01 MB  unelte/polymer/polymer/uncertainties.py
+    0.01 MB  unelte/polymer/polymer/utils.py
+    0.56 MB  unelte/polymer/polymer/water.cpython-311-x86_64-linux-gnu.so
+    0.00 MB  unelte/polymer/polymer/water.pxd
+    0.04 MB  unelte/polymer/polymer/water.pyx
+    0.00 MB  unelte/polymer/polymer_cli.py
+    0.00 MB  unelte/polymer/pyproject.toml
+    0.00 MB  unelte/polymer/tests/__init__.py
+    0.01 MB  unelte/polymer/tests/common.py
+    0.00 MB  unelte/polymer/tests/conftest.py
+    0.00 MB  unelte/polymer/tests/test_ancillary.py
+    0.00 MB  unelte/polymer/tests/test_ascii.py
+    0.00 MB  unelte/polymer/tests/test_copernicus_dem.py
+    0.00 MB  unelte/polymer/tests/test_hypso.py
+    0.00 MB  unelte/polymer/tests/test_nasa.py
+    0.00 MB  unelte/polymer/tests/test_normalize.py
+    0.00 MB  unelte/polymer/tests/test_pace.py
+    0.00 MB  unelte/polymer/tests/test_polymer.py
+    0.00 MB  unelte/polymer/tests/test_prisma.py
+    0.00 MB  unelte/polymer/tests/test_samples.py
+    0.00 MB  unelte/polymer/tools/make_L1C.py
+    0.02 MB  unelte/polymer/tools/tmpfiles.py
+    3.03 MB  unelte/polymer_ancillary/METEO/2025/192/GMAO_MERRA2.20250711T080000.MET.nc
+    3.09 MB  unelte/polymer_ancillary/METEO/2025/192/GMAO_MERRA2.20250711T090000.MET.nc
+    0.33 MB  unelte/polymer_auxdata/common/AboveRrs_gCoef_w0.dat
+    0.33 MB  unelte/polymer_auxdata/common/AboveRrs_gCoef_w10.dat
+    0.33 MB  unelte/polymer_auxdata/common/AboveRrs_gCoef_w5.dat
+    0.00 MB  unelte/polymer_auxdata/common/Matsuoka11_aphy_Table1_JGR.csv
+    0.02 MB  unelte/polymer_auxdata/common/SOLAR_SPECTRUM_WMO_86
+    0.00 MB  unelte/polymer_auxdata/common/aph_bricaud_1995.txt
+    0.01 MB  unelte/polymer_auxdata/common/aph_bricaud_1998.txt
+    0.00 MB  unelte/polymer_auxdata/common/astarmin_average.txt
+    0.02 MB  unelte/polymer_auxdata/common/astarmin_average_2015_SLSTR.txt
+    0.15 MB  unelte/polymer_auxdata/common/k_oz.csv
+    0.00 MB  unelte/polymer_auxdata/common/morel_buiteveld_bsw.txt
+    0.39 MB  unelte/polymer_auxdata/common/morel_fq.dat
+   99.55 MB  unelte/polymer_auxdata/common/no2_climatology.hdf
+    0.00 MB  unelte/polymer_auxdata/common/palmer74.dat
+    0.00 MB  unelte/polymer_auxdata/common/pope97.dat
+    0.01 MB  unelte/polymer_auxdata/common/raman_westberry13.txt
+    0.07 MB  unelte/polymer_auxdata/common/trop_f_no2_200m.hdf
+    0.04 MB  unelte/polymer_auxdata/common/vegetation.grass.avena.fatua.vswir.vh352.ucsb.asd.spectrum.txt
+   97.54 MB  unelte/polymer_auxdata/generic/LUT.hdf
+    0.68 MB  unelte/polymer_auxdata/meris/smile/v2/central_wavelen_fr.txt
+    0.17 MB  unelte/polymer_auxdata/meris/smile/v2/central_wavelen_rr.txt
+    1.01 MB  unelte/polymer_auxdata/meris/smile/v2/sun_spectral_flux_fr.txt
+    0.25 MB  unelte/polymer_auxdata/meris/smile/v2/sun_spectral_flux_rr.txt
+    0.39 MB  unelte/polymer_auxdata/modisa/HMODISA_RSRs.txt
+    0.08 MB  unelte/polymer_auxdata/msi/S2-SRF_COPE-GSEG-EOPG-TN-15-0007_3.0_S2A.csv
+    0.08 MB  unelte/polymer_auxdata/msi/S2-SRF_COPE-GSEG-EOPG-TN-15-0007_3.0_S2B.csv
+    0.08 MB  unelte/polymer_auxdata/msi/S2-SRF_COPE-GSEG-EOPG-TN-15-0007_3.0_S2C.csv
+    0.17 MB  unelte/polymer_auxdata/oli/Ball_BA_RSR.v1.2.xlsx
+    0.08 MB  unelte/polymer_auxdata/seawifs/SeaWiFS_RSRs.txt
+    0.32 MB  unelte/polymer_auxdata/viirs/VIIRSN_IDPSv3_RSRs.txt
+    0.00 MB  unelte/ruleaza_test_br.py
+    0.00 MB  unelte/test_raport_benzi.py
+
+DIMENSIUNI:
+268K	/home/work/Desktop/coasta_ro_2024/deltaview/05_06_EMODnet_corectie_coasta
+4.5M	/home/work/Desktop/coasta_ro_2024/deltaview/01_procesare_satelit
+316K	/home/work/Desktop/coasta_ro_2024/deltaview/07_POLYMER_raport_regional
+28K	/home/work/Desktop/coasta_ro_2024/deltaview/00_utilitare
+24K	/home/work/Desktop/coasta_ro_2024/deltaview/03_ASTRA_Copernicus
+16M	/home/work/Desktop/coasta_ro_2024/deltaview/_de_sters
+7.5G	/home/work/Desktop/coasta_ro_2024/deltaview/date
+40K	/home/work/Desktop/coasta_ro_2024/deltaview/CITESTE-MA.md
+4.9M	/home/work/Desktop/coasta_ro_2024/deltaview/.ipynb_checkpoints
+20K	/home/work/Desktop/coasta_ro_2024/deltaview/11_interfata_web
+48K	/home/work/Desktop/coasta_ro_2024/deltaview/10_sentinel2
+676K	/home/work/Desktop/coasta_ro_2024/deltaview/04_balize_EUXINUS
+2.6M	/home/work/Desktop/coasta_ro_2024/deltaview/08_arhiva_turbiditate
+28K	/home/work/Desktop/coasta_ro_2024/deltaview/00_probe_teren
+25M	/home/work/Desktop/coasta_ro_2024/deltaview/web_export
+6.9M	/home/work/Desktop/coasta_ro_2024/deltaview/config
+10M	/home/work/Desktop/coasta_ro_2024/deltaview/09_harti_ROSPIN
+56K	/home/work/Desktop/coasta_ro_2024/deltaview/02_validare_GEM
+2.0G	/home/work/Desktop/coasta_ro_2024/deltaview/unelte
+105M	/home/work/Desktop/coasta_ro_2024/deltaview/tmp
+
+git:
+False
+gitignore:
+False

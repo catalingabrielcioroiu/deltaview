@@ -1,0 +1,49 @@
+00_probe_teren/DeltaView_probe_teren.ipynb | cell0:markdown | L5 | Mihael | **De ce există (4.12.2026).** Laboratorul a confirmat că pentru campania GEM 2021 coloana corectă este `Chla` (ecuațiile Lorenzen, corectată cu acid). Tabelul v
+00_probe_teren/DeltaView_probe_teren.ipynb | cell5:markdown | L12 | Mihael | Celula ia singură valoarea din satelit: produsul Copernicus din arhiva DeltaView, aceeași zi sau ±1 zi, 3×3 pixeli, minimum 5 valizi. Probele GEM și ASTRA din n
+00_probe_teren/DeltaView_probe_teren.ipynb | cell7:markdown | L1 | Mihael | **Celula P3: steagurile de calitate.** Aceleași reguli ca la Mihaela:
+01_procesare_satelit/DeltaView_v2.ipynb | cell0:markdown | L17 | Secret | **Conturi necesare (gratuite):** NASA Earthdata și Copernicus Data Space (dataspace.copernicus.eu). În Colab pune-le la Secrets (cheița din stânga): `EARTHDATA_
+01_procesare_satelit/DeltaView_v2.ipynb | cell0:markdown | L17 | USERNAME | **Conturi necesare (gratuite):** NASA Earthdata și Copernicus Data Space (dataspace.copernicus.eu). În Colab pune-le la Secrets (cheița din stânga): `EARTHDATA_
+01_procesare_satelit/DeltaView_v2.ipynb | cell0:markdown | L17 | PASSWORD | **Conturi necesare (gratuite):** NASA Earthdata și Copernicus Data Space (dataspace.copernicus.eu). În Colab pune-le la Secrets (cheița din stânga): `EARTHDATA_
+01_procesare_satelit/DeltaView_v2.ipynb | cell0:markdown | L17 | USERNAME | **Conturi necesare (gratuite):** NASA Earthdata și Copernicus Data Space (dataspace.copernicus.eu). În Colab pune-le la Secrets (cheița din stânga): `EARTHDATA_
+01_procesare_satelit/DeltaView_v2.ipynb | cell0:markdown | L17 | PASSWORD | **Conturi necesare (gratuite):** NASA Earthdata și Copernicus Data Space (dataspace.copernicus.eu). În Colab pune-le la Secrets (cheița din stânga): `EARTHDATA_
+01_procesare_satelit/DeltaView_v2.ipynb | cell5:code | L37 | secret | def secret(nume):
+01_procesare_satelit/DeltaView_v2.ipynb | cell5:code | L38 | parol | """Ia o parolă din Colab Secrets, din variabilele de mediu sau o cere de la tastatură."""
+01_procesare_satelit/DeltaView_v2.ipynb | cell5:code | L38 | Secret | """Ia o parolă din Colab Secrets, din variabilele de mediu sau o cere de la tastatură."""
+01_procesare_satelit/DeltaView_v2.ipynb | cell6:markdown | L3 | parol | - **Copernicus Data Space (CDSE):** pentru OLCI L2 WFR și imaginile brute L1. Verifică doar că parola e bună.
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:code | L3 | secret | secret("EARTHDATA_USERNAME"); secret("EARTHDATA_PASSWORD")
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:code | L3 | USERNAME | secret("EARTHDATA_USERNAME"); secret("EARTHDATA_PASSWORD")
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:code | L3 | secret | secret("EARTHDATA_USERNAME"); secret("EARTHDATA_PASSWORD")
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:code | L3 | PASSWORD | secret("EARTHDATA_USERNAME"); secret("EARTHDATA_PASSWORD")
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:code | L5 | USERNAME | os.environ["EARTHDATA_u"], os.environ["EARTHDATA_p"] = os.environ["EARTHDATA_USERNAME"], os.environ["EARTHDATA_PASSWORD"]   # pentru ACOLITE
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:code | L5 | PASSWORD | os.environ["EARTHDATA_u"], os.environ["EARTHDATA_p"] = os.environ["EARTHDATA_USERNAME"], os.environ["EARTHDATA_PASSWORD"]   # pentru ACOLITE
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:code | L7 | USERNAME | netrc.write_text(f"machine urs.earthdata.nasa.gov login {os.environ['EARTHDATA_USERNAME']} password {os.environ['EARTHDATA_PASSWORD']}\n")
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:code | L7 | password | netrc.write_text(f"machine urs.earthdata.nasa.gov login {os.environ['EARTHDATA_USERNAME']} password {os.environ['EARTHDATA_PASSWORD']}\n")
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:code | L7 | PASSWORD | netrc.write_text(f"machine urs.earthdata.nasa.gov login {os.environ['EARTHDATA_USERNAME']} password {os.environ['EARTHDATA_PASSWORD']}\n")
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:code | L10 | token | def token_cdse():
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:code | L11 | token | r = requests.post("https://identity.dataspace.copernicus.eu/auth/realms/CDSE/protocol/openid-connect/token",
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:code | L12 | password | data={"client_id": "cdse-public", "grant_type": "password",
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:code | L13 | username | "username": secret("CDSE_USERNAME"), "password": secret("CDSE_PASSWORD")}, timeout=60)
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:code | L13 | secret | "username": secret("CDSE_USERNAME"), "password": secret("CDSE_PASSWORD")}, timeout=60)
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:code | L13 | USERNAME | "username": secret("CDSE_USERNAME"), "password": secret("CDSE_PASSWORD")}, timeout=60)
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:code | L13 | password | "username": secret("CDSE_USERNAME"), "password": secret("CDSE_PASSWORD")}, timeout=60)
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:code | L13 | secret | "username": secret("CDSE_USERNAME"), "password": secret("CDSE_PASSWORD")}, timeout=60)
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:code | L13 | PASSWORD | "username": secret("CDSE_USERNAME"), "password": secret("CDSE_PASSWORD")}, timeout=60)
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:code | L15 | token | return r.json()["access_token"]
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:code | L17 | token | token_cdse()
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:output | L1 | USERNAME | EARTHDATA_USERNAME:  ········
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:output | L2 | PASSWORD | EARTHDATA_PASSWORD:  ········
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:output | L3 | USERNAME | CDSE_USERNAME:  ········
+01_procesare_satelit/DeltaView_v2.ipynb | cell7:output | L4 | PASSWORD | CDSE_PASSWORD:  ········
+01_procesare_satelit/DeltaView_v2.ipynb | cell13:code | L23 | token | with requests.get(url, headers={"Authorization": f"Bearer {token_cdse()}"}, stream=True, timeout=900) as r:
+01_procesare_satelit/DeltaView_v2.ipynb | cell22:output | L21 | token | [32m     23[39m     [38;5;28;01mwith[39;00m requests.get(url, headers={[33m"Authorization"[39m: [33mf"Bearer {token_cdse()}"[39m}, stream=[38;5;28;01mT
+02_validare_GEM/DeltaView_validare.ipynb | cell2:markdown | L1 | parol | **Celula V0: încărcarea setărilor și a funcțiilor din notebook-ul principal.** Rulează din `DeltaView_v2.ipynb` doar Celulele 0–8: instalarea, configurarea, con
+03_ASTRA_Copernicus/DeltaView_SeaDataNet_CMEMS.ipynb | cell1:markdown | L10 | parol | | **Atenție** | S0 și S4 cer parolele (rulează celulele 0–8 din `DeltaView_v2`). Graficul S5 folosește acum pentru 2021 valorile `Chla`. `chl_oc4me_calibrat` di
+03_ASTRA_Copernicus/DeltaView_SeaDataNet_CMEMS.ipynb | cell2:markdown | L1 | parol | **Celula S0: încărcarea setărilor și a funcțiilor din notebook-ul principal.** Rulează din `DeltaView_v2.ipynb` doar Celulele 0–8: instalarea, configurarea, con
+CITESTE-MA.md | fisier | L150 | parol | **Atenție:** `unelte/polymer/.env` și `unelte/acolite/config/credentials.txt` pot conține parole (CDSE, Earthdata). Nu le trimite și nu le pune pe GitHub.
+CITESTE-MA.md | fisier | L237 | Mihael | | `balize_chl_corectat.csv` | `date/` | 921 de zile cu `chl_baliza_corectat` (fluorescență + turbiditate + salinitate) | Q3 | final. **Ancorat pe satelit:** bun
+
+CONTINUT unelte/polymer/.env (mascat):
+DIR_POLYMER_AUXDATA=/h***
+DIR_POLYMER_ANCILLARY=/h***
+
+~/.copernicusmarine exista: True
